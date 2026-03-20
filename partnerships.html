@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partnerships & Involvements | Holy Trinity International Mission</title>
+
+  <!-- SEO -->
+  <meta name="description"
+    content="Join Holy Trinity International Mission through prayer, financial support, leadership training, and missionary sending. Be part of global Christian mission in Kenya.">
+  <meta name="keywords" content="partnership, mission support, Christian ministry, Kenya, Holy Trinity Mission">
+  <meta name="author" content="Dominic Kimani">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Partnerships & Involvements | Holy Trinity Mission">
+  <meta property="og:description"
+    content="Pray, donate, or support leaders and missionaries. Join Holy Trinity International Mission in Kenya.">
+  <meta property="og:image" content="images/WhatsApp Image 2026-03-11 at 08.22.05.jpeg">
+  <meta property="og:url" content="https://domgit2017.github.io/holytrinitymision/partnerships.html">
+  <meta property="og:type" content="website">
+
+  <link rel="stylesheet" href="css/partnerships-styles.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="h1">Partnerships and Involvements</div>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav class="nav">
+    <a class="link" href="index.html">Home</a>
+    <button class="donate-btn" onclick="openMpesaModal()">DONATE</button>
+  </nav>
+
+  <!-- M-PESA MODAL -->
+  <div id="mpesaModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeMpesaModal()">&times;</span>
+      <h2>M-Pesa Donation</h2>
+      <p><strong>Paybill:</strong> 522522</p>
+      <p><strong>Account:</strong> <span id="accountNumber">1350150231</span></p>
+      <button onclick="copyAccount()">Copy Account Number</button>
+      <p>Thank you for supporting Holy Trinity Mission 🙏</p>
+    </div>
+  </div>
+
+  <!-- PARTNERSHIP SECTIONS -->
+  <section class="middle">
+    <div class="visions">
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-11 at 08.22.05.jpeg" alt="Prayer partnership"
+          onclick="expandImage(this)">
+      </div>
+      <p><b>Prayer Partnership</b></p>
+      <p>Pray regularly for the ministry, leaders, missionaries, and mission fields. Join prayer meetings, fasting
+        days, and prayer chains.</p>
+      <p class="vision-subheads">IMPACT</p>
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-13 at 14.16.09.jpeg" alt="Prayer impact"
+          onclick="expandImage(this)">
+      </div>
+      <p>Spiritual strength and divine direction for mission work.</p>
+    </div>
+
+    <div class="visions">
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-11 at 08.25.13.jpeg" alt="Financial partnership"
+          onclick="expandImage(this)">
+      </div>
+      <p><b>Financial Partnership</b></p>
+      <p>Provide monthly or one-time financial support. Sponsor mission programs or leadership training.</p>
+      <p class="vision-subheads">IMPACT</p>
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-13 at 14.16.10.jpeg" alt="Financial impact"
+          onclick="expandImage(this)">
+      </div>
+      <p>Sustains and expands mission activities.</p>
+    </div>
+
+    <div class="visions">
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-11 at 08.22.08.jpeg" alt="Leadership support"
+          onclick="expandImage(this)">
+      </div>
+      <p><b>Leadership & Training Support</b></p>
+      <p>Provide trainers, teachers, and mentors. Support leadership development programs.</p>
+      <p class="vision-subheads">IMPACT</p>
+      <div class="images">
+        <img class="photos" src="images/all.jpeg" alt="Leadership impact" onclick="expandImage(this)">
+      </div>
+      <p>Well-equipped leaders and missionaries with a mature, consistent walk with God.</p>
+    </div>
+
+    <div class="visions">
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-13 at 14.16.11.jpeg" alt="Missionary support"
+          onclick="expandImage(this)">
+      </div>
+      <p><b>Missionary Support & Sending</b></p>
+      <p>Send missionaries through the mission, provide care and encouragement.</p>
+      <p class="vision-subheads">IMPACT</p>
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-13 at 14.16.10 (1).jpeg" alt="Missionary impact"
+          onclick="expandImage(this)">
+      </div>
+      <p>Effective and sustainable mission service empowering local communities and leadership.</p>
+    </div>
+
+    <div class="visions">
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-11 at 08.25.14.jpeg" alt="Advocacy"
+          onclick="expandImage(this)">
+      </div>
+      <p><b>Advocacy & Networking</b></p>
+      <p>Promote the ministry through churches and events. Serve as a mission ambassador in your community.</p>
+      <p class="vision-subheads">IMPACT</p>
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-11 at 08.32.07.jpeg" alt="Advocacy impact"
+          onclick="expandImage(this)">
+      </div>
+      <p>Wider reach, stronger mission networks, and measurable social impact.</p>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>We invite partnerships between churches...</p>
+    <p><b>Our Partnership Belief</b></p>
+    <p>We believe partnership is a shared calling...</p>
+    <hr style="background:rgb(151,164,6)">
+    <p>© 2026 Holy Trinity International Mission. All Rights Reserved</p>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a class="whatsapp-float" href="https://wa.me/254782729130" target="_blank">Chat With Us</a>
+
+  <!-- IMAGE MODAL -->
+  <div id="imageModal" class="modal" onclick="closeImageModal()">
+    <img class="modal-content" id="expandedImg" alt="Expanded image">
+  </div>
+
+  <!-- SCRIPT -->
+  <script>
+    function expandImage(img) {
+      let modal = document.getElementById("imageModal");
+      let modalImg = document.getElementById("expandedImg");
+      modal.classList.add("show");
+      modalImg.src = img.src;
+    }
+
+    function closeImageModal() {
+      document.getElementById("imageModal").classList.remove("show");
+    }
+
+    function openMpesaModal() {
+      document.getElementById("mpesaModal").classList.add("show");
+    }
+
+    function closeMpesaModal() {
+      document.getElementById("mpesaModal").classList.remove("show");
+    }
+
+    function copyAccount() {
+      let acc = document.getElementById("accountNumber").innerText;
+      navigator.clipboard.writeText(acc);
+      alert("Account number copied: " + acc);
+    }
+
+    window.onclick = function (event) {
+      let modal = document.getElementById("mpesaModal");
+      if (event.target === modal) closeMpesaModal();
+    }
+  </script>
+
+</body>
+
+</html>
